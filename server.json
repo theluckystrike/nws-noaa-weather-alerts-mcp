@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/nws-noaa-weather-alerts-mcp",
+  "title": "NWS NOAA Weather Alerts MCP",
+  "description": "Live NWS NOAA active weather alerts, point forecasts, hourly forecasts, and observations.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/nws-noaa-weather-alerts-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nws-noaa-weather-alerts-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
