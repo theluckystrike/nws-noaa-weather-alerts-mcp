@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/nws-noaa-weather-alerts-mcp",
   "title": "NWS NOAA Weather Alerts MCP",
   "description": "Live NWS NOAA active weather alerts, point forecasts, hourly forecasts, and observations.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp",
     "source": "github"
